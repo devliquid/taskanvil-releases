@@ -18,6 +18,9 @@ Get the newest version from [Releases](https://github.com/devliquid/taskanvil-re
 - In Settings you choose whether it starts when you sign in, or with the computer before anybody signs in. For the second, Windows asks for permission once.
 - Was the computer off or asleep when a task was due? It catches up once, or skips it; you choose for each task.
 - It looks for a new version once a day (you can turn that off) and updates when you say so. Every update is checked against its SHA-256 file.
+- A task can wake the computer from sleep and let it go back to sleep afterwards. Most Linux computers ask for your permission once. A computer that is turned off stays off.
+- Backups are ordinary .zip files. When you save only what changed, use "Get files back" in TaskAnvil: it puts the right files together from all of them.
+- Phone messages are off until you turn them on. They go through ntfy.sh, or your own ntfy server, with the name of the task, what went wrong and the name of the computer.
 - Your tasks stay on your computer, in `%APPDATA%\TaskAnvil` or `~/.config/taskanvil`.
 - The files are not signed, so Windows may show a "Windows protected your PC" notice the first time.
 
